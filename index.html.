@@ -1,0 +1,55 @@
+!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rentrée solennelle | AEEMCI SC2</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: #0f4c3a;
+            color: white;
+            font-family: sans-serif;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        h1 {
+            font-family: serif;
+            font-size: 2.3rem;
+            margin: 24px 16px;
+        }
+        .comite {
+            border-top: 3px solid #e3b23c;
+            border-bottom: 3px solid #e3b23c;
+            padding: 10px 0;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+        .devise {
+            background: white;
+            color: #0f4c3a;
+            margin: 24px;
+            padding: 20px;
+            border-radius: 120px 120px 12px 12px;
+            padding-top: 50px;
+            line-height: 1.6;
+            max-width: 320px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Bienvenue à la rentrée solennelle</h1>
+    <p class="comite">AEEMCI - Sous-comité 2</p>
+    <p class="devise">Sous-comité 2 pour le développement de l'intelligence islamique !</p>
+    <div class="devise" style="border-radius:12px; padding:20px;">
+        <h2>Infos pratiques</h2>
+        <p>Date : 16 juillet 2026</p>
+        <p>Heure : 14h00</p>
+        <p>Lieu : Collège moderne Dar es Salam</p>
+    </div>
+</body>
+</html>
